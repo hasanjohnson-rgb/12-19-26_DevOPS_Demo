@@ -1,10 +1,10 @@
 This file is a demo for class 8. 
 
-My name is <insert name here>
+My name is <Dr. T. Hasan Johnson>
 
-I want to make <insert amount here>
+I want to make <$600,000 per year>
 
-I want to be <insert amount here> away from Lizzo.
+I want to be <far away> away from Lizzo.
 
 I want to be a <insert job title here>
 
